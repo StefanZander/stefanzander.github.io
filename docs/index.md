@@ -45,9 +45,8 @@ Konkret lernen Sie in diesem Modul...
 * wie Sie zentrale Anforderungen identifizieren und deren Umsetzungsgrad methodisch korrekt evaluieren
 * wie Sie sich gut auf eine Abschlussarbeit vorbereiten
 
-Ausführliche Informationen zum Inhalt des Moduls finden Sie in der [Modulbeschreibung](https://obs.fbi.h-da.de/mhb/modul.php?nr=30.2672&sem=20231).
+Ausführliche Informationen zum Inhalt des Moduls finden Sie auf den [Portalseiten zur Lehrveranstaltung](https://zander-vba.netlify.app/).
 
-[Link zum Etherpad zur Erwartungshaltung der Veranstaltung]( https://etherpad.h-da.de/p/l9QfT9M_3Q3nbtnTp3jb)
 
 ---
 
